@@ -30,13 +30,13 @@ Fideua con soja texturizada
 
 ## 👩‍🍳 Instructions
 
-1. Poner a hidratar la soja texturizada con pimenton y hierbas provenzales.
-2. Calienta el caldo de verduras con el azafrán y hazlo hervir. Una vez hieva baja el fuego y mantenlo caliente.
-2. Corta las verduras en trozos pequeños.
-3. En una sartén o hoya grande freír las verduras con un poco de aceite hasta que la cebolla esté amarilla. Fuego medio-alto e ir removiendo.
-4. Añadir fideos, soja y pimentón. Fuego medio-alto 2min.
-5. Vierte el caldo de verduras y añade sal. Pon a fuego alto hasta que empiece a hervir.
-6. Baja el fuego a bajo y cocina durante 5min.
+1. Poner a hidratar **200 g de soja texturizada** con pimentón y hierbas provenzales.
+2. Calienta **500 mL de caldo de verduras** con **½ sobre de azafrán triturado** y hazlo hervir. Una vez hierva, baja el fuego y mantenlo caliente.
+3. Corta en trozos pequeños **4 dientes de ajo, 2 cebollas, 1 pimiento morrón rojo, 1 pimiento verde, 1 calabacín y 2 tomates**.
+4. En una sartén u olla grande freír las verduras con un poco de aceite hasta que la cebolla esté amarilla. Fuego medio-alto e ir removiendo.
+5. Añadir **500 g de fideos de fideuá**, la soja hidratada y el pimentón. Fuego medio-alto 2min.
+6. Vierte el caldo de verduras y añade sal. Pon a fuego alto hasta que empiece a hervir.
+7. Baja el fuego a bajo y cocina durante 5min.
 
 ---
 

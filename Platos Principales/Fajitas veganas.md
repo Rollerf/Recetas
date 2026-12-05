@@ -32,8 +32,8 @@ Fajitas veganas de tofu
 
 ## 👩‍🍳 Instrucciones
 
-1. La noche anterior a la elaboración del plato preparar para marinar. Cortar las verduras y tofu. Rayar la zanahoria y poner en un bol.
-2. Agregar al bol zumo de limón exprimido, salsa de soja, aceite de oliva, pimentón dulce, hiervas provenzales, ajo en polvo y sal.
+1. La noche anterior a la elaboración del plato, cortar **1 cebolla, 1 pimiento morrón verde, 1 pimiento morrón rojo, 1 diente de ajo, 2 tomates y 400 g de tofu**. Rallar **2 zanahorias medianas** y poner todo en un bol para marinar.
+2. Agregar al bol **el zumo de 1 limón**, salsa de soja, aceite de oliva, pimentón dulce, hierbas provenzales, ajo en polvo y sal.
 3. Mezclar bien y dejar en la nevera. Si se puede remover tras dos horas.
 4. Al día siguiente hacer todo en un hoya.
 5. Una vez este echo el relleno, calentar las fajitas según indicaciones del envase.

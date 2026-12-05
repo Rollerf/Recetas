@@ -31,12 +31,12 @@ Garbanzos al curry caldosos.
 
 ## 👩‍🍳 Instructions
 
-1. Cocer garbanzos previamente hidratados. En la hoya a presión 25min después de que empieza a cantar.
-2. Cortar las zanahorias, pimientos, cebollas y ajos.
+1. Cocer los **500 g de garbanzos (peso en seco)** previamente hidratados. En la olla a presión 25min después de que empieza a cantar.
+2. Cortar **4 zanahorias medianas, 1 pimiento morrón rojo, 1 pimiento morrón verde, 2 cebollas y 4 dientes de ajo**.
 3. Poner los ingredientes cortados en una hoya con aceite hasta que la cebolla se ponga amarillenta. Fuego medio-alto e ir removiendo.
-4. Cortar el calabacín y los champiñones. Agregar si la cebolla de la hoya ya esta amarillenta. Fuego medio e ir removiendo.
-5. Agregar especias y sal al gusto. Mezclar bien y dejar en fuego medio-bajo 10 minutos.
-6. Agregar leche de coco y mezclar todo. Dejar 10 minutos a fuego medio.
+4. Cortar **1 calabacín y 200 g de setas o champiñones**. Agregar si la cebolla de la olla ya está amarillenta. Fuego medio e ir removiendo.
+5. Agregar **comino, curry, cúrcuma, pimienta negra y sal al gusto**. Mezclar bien y dejar en fuego medio-bajo 10 minutos.
+6. Agregar **1 bote de leche de coco de 400 g** y mezclar todo. Dejar 10 minutos a fuego medio.
 7. Agregar garbanzos y sal al gusto. Dejar reposar 15 minutos a fuego bajo.
 
 ---
